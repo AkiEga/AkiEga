@@ -17,10 +17,6 @@ I'm a developer based in Japan 🇯🇵
 
 #### VS Code Extensions
 - [file-open-history](https://github.com/AkiEga/file-open-history) — This extension outputs history of file opening actions in vscode
-- [vscode-extension-ascii-sketch](https://github.com/AkiEga/vscode-extension-ascii-sketch) — VS Code extension to support to sketch ascii arts
-- [vscode-extension-section-info](https://github.com/AkiEga/vscode-extension-section-info)
-- [vscode-extension-svg-sketch](https://github.com/AkiEga/vscode-extension-svg-sketch) — VS Code Extension for editting svg files with simple GUI
-- [vscode-extension-tree](https://github.com/AkiEga/vscode-extension-tree) — tree command utilized vscode UI elements
 #### Embedded Systems / Hardware
 - [pico_arcade_controller](https://github.com/AkiEga/pico_arcade_controller) — Arcade joystick controller built with Raspberry Pi Pico (USB HID). Supports mouse cursor movement, long-press acceleration, and window switching via rapid left/right inputs.
 - [ega-right-kb](https://github.com/AkiEga/ega-right-kb) — Custom right-side keyboard powered by Raspberry Pi Pico with GPIO key mapping and HID support.
